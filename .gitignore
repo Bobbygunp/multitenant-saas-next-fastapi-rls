@@ -1,0 +1,8 @@
+apps/web/node_modules/
+apps/api/.venv/
+**/__pycache__/
+*.pyc
+.DS_Store
+.env
+**/.next/
+
